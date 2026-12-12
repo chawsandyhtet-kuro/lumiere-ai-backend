@@ -463,8 +463,7 @@ async def analyze_face(file: UploadFile = File(...)):
 async def apply_makeup(
     file: UploadFile = File(...),
     look: str = Query(
-        "clean_girl",
-        enum=["clean_girl", "douyin", "soft_glam", "latte", "strawberry", "siren", "classic_glam"]
+        ["clean_girl", "douyin", "soft_glam", "latte", "strawberry", "siren", "classic_glam"]
     )
 ):
     contents = await file.read()
